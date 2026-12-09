@@ -70,6 +70,9 @@ a { color: inherit; }
 
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1rem; }
 .note { color: var(--muted); margin-top: 1.5rem; }
+.tip { background: var(--bg); border-left: 4px solid var(--accent); border-radius: var(--radius); padding: 1rem 1.3rem; margin-top: 1.5rem; }
+.tip h3 { margin: 0 0 .3rem; }
+.tip p { margin: 0; }
 
 footer { text-align: center; padding: 2.5rem 1.25rem; border-top: 1px solid #eee; }
 footer img { margin: 0 auto 1rem; }
