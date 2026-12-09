@@ -83,7 +83,14 @@ a { color: inherit; }
 .block.alt > * { max-width: 1080px; margin-left: auto; margin-right: auto; }
 .block h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.015em; font-size: 1.9rem; line-height: 1.15; margin: 0 0 1rem; }
 
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.class-card {
+  display: grid; grid-template-columns: 1fr auto; gap: 1.5rem 2rem; align-items: center;
+  background: var(--alt); border-radius: var(--radius); padding: 1.4rem 1.6rem; margin-top: 2rem;
+}
+.class-card h3 { margin: 0 0 .3rem; font-size: 1.25rem; }
+.class-card p { margin: 0; }
+.class-card p:not(.when) { color: var(--muted); }
+.class-actions { display: grid; gap: .6rem; justify-items: center; }
 .event { max-width: 1080px; margin: 2.75rem auto 0; padding: 0 1.25rem; }
 .event-inner {
   display: grid; grid-template-columns: auto 1fr auto; gap: 1.5rem; align-items: center;
@@ -101,8 +108,6 @@ a { color: inherit; }
 .checks { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: .55rem; }
 .checks li { position: relative; padding-left: 1.5rem; }
 .checks li::before { content: ""; position: absolute; left: 0; top: .5em; width: .6rem; height: .6rem; border-radius: 50%; background: var(--accent); }
-.card { border: 1px solid #e6e6e6; border-radius: var(--radius); padding: 1.3rem; }
-.card.highlight { border: 2px solid var(--accent); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 .rooster, .pricing { scroll-margin-top: 80px; }
 .rooster { margin-top: 2.25rem; }
@@ -126,7 +131,7 @@ a { color: inherit; }
 .pricing h3 { margin: 0 0 .25rem; }
 .pricing div p { margin: 0; }
 .pricing .link { white-space: nowrap; }
-.card h3, .person h3, .two h3 { margin: 0 0 .3rem; }
+.person h3, .two h3 { margin: 0 0 .3rem; }
 .when { font-weight: 700; margin: 0 0 .5rem; }
 .link { font-weight: 700; color: var(--accent); }
 
@@ -147,7 +152,9 @@ footer a { margin: 0 .2rem; }
 
 @media (max-width: 800px) {
   .gallery { grid-template-columns: repeat(2, 1fr); }
-  .cards, .two, .split { grid-template-columns: 1fr; }
+  .two, .split { grid-template-columns: 1fr; }
+  .class-card { grid-template-columns: 1fr; }
+  .class-actions { justify-items: start; }
   .split { gap: 1.75rem; }
   .event { margin-top: 2rem; }
   .event-inner { grid-template-columns: 1fr; gap: 1rem; justify-items: start; }
