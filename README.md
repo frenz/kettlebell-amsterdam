@@ -1,6 +1,6 @@
 # Kettlebell Amsterdam website
 
-Static one-page site for Kettlebell Amsterdam: logo, training info, locations, team, and links to Eversports (booking), Instagram, volcmar.com and Kettlebell Outdoor.
+Static one-page site for Kettlebell Amsterdam: logo, training info, locations, team, and links to Eversports (booking), Instagram and volcmar.com.
 
 - `index.html`: the page (Dutch)
 - `style.css`: styles
