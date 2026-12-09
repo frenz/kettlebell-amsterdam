@@ -178,6 +178,16 @@ a { color: inherit; }
 .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 3rem; margin-top: 1.5rem; }
 .faq h3 { margin: 0 0 .35rem; font-size: 1.05rem; }
 .faq p { margin: 0; }
+.contact { background: var(--ink); color: #fff; padding: 4rem 1.25rem; }
+.contact-inner { max-width: 1080px; margin: 0 auto; }
+.contact h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.015em; font-size: clamp(1.6rem, 3.2vw, 2.3rem); line-height: 1.15; margin: 0; text-wrap: balance; }
+.contact-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.75rem; }
+.contact-option { display: block; height: 100%; text-decoration: none; color: #fff; background: #1d1d1d; border: 1px solid #333; border-radius: var(--radius); padding: 1.35rem 1.4rem; transition: border-color .15s ease; }
+.contact-option:hover, .contact-option:focus-visible { border-color: var(--accent-bright); }
+.contact-option h3 { margin: 0 0 .5rem; font-size: 1.15rem; }
+.contact-option p { margin: 0 0 1rem; color: var(--dark-muted); }
+.contact-option .link { color: var(--accent-bright); }
+#contact { scroll-margin-top: 70px; }
 
 footer { text-align: center; padding: 2.5rem 1.25rem; border-top: 1px solid #eee; }
 footer img { margin: 0 auto 1rem; }
@@ -196,6 +206,8 @@ footer a { margin: 0 .2rem; }
   .person { grid-template-columns: 110px 1fr; gap: 1rem; }
   .podium { grid-template-columns: 120px 1fr; gap: 1rem; }
   .faq { grid-template-columns: 1fr; gap: 1.5rem; }
+  .contact { padding: 3rem 1.25rem; }
+  .contact-options { grid-template-columns: 1fr; }
   .class-card { grid-template-columns: 1fr; }
   .class-actions { justify-items: start; }
   .locations { grid-template-columns: 1fr; }
