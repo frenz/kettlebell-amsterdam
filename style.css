@@ -81,6 +81,13 @@ a { color: inherit; }
 .block h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.015em; font-size: 1.9rem; line-height: 1.15; margin: 0 0 1rem; }
 
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
+.split { display: grid; grid-template-columns: 1.05fr .95fr; gap: 2.5rem; align-items: center; }
+.split > div > p:first-child { font-size: 1.1rem; }
+.split h3 { margin: 1.5rem 0 .25rem; }
+.side-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+.checks { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: .55rem; }
+.checks li { position: relative; padding-left: 1.5rem; }
+.checks li::before { content: ""; position: absolute; left: 0; top: .5em; width: .6rem; height: .6rem; border-radius: 50%; background: var(--accent); }
 .card { border: 1px solid #e6e6e6; border-radius: var(--radius); padding: 1.3rem; }
 .card.highlight { border: 2px solid var(--accent); }
 .card h3, .person h3, .two h3 { margin: 0 0 .3rem; }
@@ -104,7 +111,8 @@ footer a { margin: 0 .2rem; }
 
 @media (max-width: 800px) {
   .gallery { grid-template-columns: repeat(2, 1fr); }
-  .cards, .two { grid-template-columns: 1fr; }
+  .cards, .two, .split { grid-template-columns: 1fr; }
+  .split { gap: 1.75rem; }
   .top { padding: .55rem 1rem; gap: .75rem; }
   .js .menu-toggle {
     display: inline-flex; align-items: center; justify-content: center;
