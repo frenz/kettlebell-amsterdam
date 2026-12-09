@@ -190,6 +190,10 @@ a { color: inherit; }
 .contact-option p { margin: 0 0 1rem; color: var(--dark-muted); }
 .contact-option .link { color: var(--accent-bright); }
 #contact { scroll-margin-top: 70px; }
+.notfound { max-width: 720px; margin: 0 auto; padding: 5rem 1.25rem 6rem; }
+.notfound h1 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.02em; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; margin: 0 0 1rem; text-wrap: balance; }
+.notfound p { font-size: 1.1rem; }
+.notfound .actions { justify-content: flex-start; }
 
 footer { border-top: 1px solid var(--line); padding: 3rem 1.25rem 2rem; }
 .footer-grid { max-width: 1080px; margin: 0 auto 2.25rem; display: grid; grid-template-columns: 1.6fr 1fr 1.2fr 1.2fr; gap: 2rem; }
