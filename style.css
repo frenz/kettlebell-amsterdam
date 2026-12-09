@@ -13,6 +13,8 @@
   --bg: #fff;
   --alt: #f3f3f1;
   --accent: #b84a2e;
+  --accent-soft: #fbeee9;
+  --accent-line: #ebc4b5;
   --radius: 14px;
   --font-display: "Archivo", "Arial Black", system-ui, sans-serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Verdana, sans-serif;
@@ -80,7 +82,17 @@ a { color: inherit; }
 .block.alt > * { max-width: 1080px; margin-left: auto; margin-right: auto; }
 .block h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.015em; font-size: 1.9rem; line-height: 1.15; margin: 0 0 1rem; }
 
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.event { max-width: 1080px; margin: 2.75rem auto 0; padding: 0 1.25rem; }
+.event-inner {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 1.5rem; align-items: center;
+  background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: var(--radius); padding: 1.25rem 1.5rem;
+}
+.event-date { display: flex; flex-direction: column; align-items: center; margin: 0; padding-right: 1.5rem; border-right: 1px solid var(--accent-line); line-height: 1; }
+.event-date strong { font-family: var(--font-display); font-weight: 800; font-size: 2.4rem; }
+.event-date span { font-size: .85rem; font-weight: 700; margin-top: .25rem; }
+.event-body h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.01em; font-size: 1.35rem; line-height: 1.2; margin: 0 0 .3rem; }
+.event-body p { margin: 0; }
 .split { display: grid; grid-template-columns: 1.05fr .95fr; gap: 2.5rem; align-items: center; }
 .split > div > p:first-child { font-size: 1.1rem; }
 .split h3 { margin: 1.5rem 0 .25rem; }
@@ -113,6 +125,9 @@ footer a { margin: 0 .2rem; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .cards, .two, .split { grid-template-columns: 1fr; }
   .split { gap: 1.75rem; }
+  .event { margin-top: 2rem; }
+  .event-inner { grid-template-columns: 1fr; gap: 1rem; justify-items: start; }
+  .event-date { flex-direction: row; align-items: baseline; gap: .45rem; padding: 0; border: 0; }
   .top { padding: .55rem 1rem; gap: .75rem; }
   .js .menu-toggle {
     display: inline-flex; align-items: center; justify-content: center;
