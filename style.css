@@ -241,6 +241,8 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
   .js.menu-open .top nav { display: flex; }
   .top nav a { padding: .75rem 0; font-size: 1.05rem; }
   .top nav a.lang { align-self: flex-start; margin-top: .5rem; padding: .5rem .85rem; }
+  html:not(.js) .top { flex-wrap: wrap; }
+  html:not(.js) .top nav { order: 3; flex-basis: 100%; flex-wrap: wrap; gap: 0 1.1rem; padding-top: .25rem; border-top: 1px solid #eee; }
 
   .hero-inner { grid-template-columns: 1fr; gap: 2rem; padding: 2.5rem 1.25rem 2rem; }
   .hero .actions .btn { flex: 1 1 auto; text-align: center; }
