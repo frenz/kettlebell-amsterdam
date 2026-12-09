@@ -1,9 +1,14 @@
 # Kettlebell Amsterdam website
 
-Static one-page site for Kettlebell Amsterdam: logo, training info, locations, team, and links to Eversports (booking), Instagram and volcmar.com.
+Static one-page site for Kettlebell Amsterdam: schedule, prices, locations, team, FAQ and contact, with links to Eversports (booking), Instagram and volcmar.com.
 
 - `index.html`: the page (Dutch)
+- `en/index.html`: the page (English)
+- `404.html`: not-found page served by GitHub Pages
 - `style.css`: styles
-- `images/`: logo, favicon and photos
+- `menu.js`: mobile navigation toggle
+- `fonts/`: self-hosted Archivo heading font (SIL Open Font License, see `fonts/OFL.txt`)
+- `images/`: logo, icons and photos (WebP with JPEG fallback)
+- `robots.txt`, `sitemap.xml`: for search engines
 
 No build step: open `index.html` in a browser. To host it, GitHub Pages can serve the repo root, and the domain kettlebellamsterdam.nl can point to it.
