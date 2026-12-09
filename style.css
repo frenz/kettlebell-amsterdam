@@ -30,6 +30,10 @@ a { color: inherit; }
 .top nav { display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; }
 .top nav a { text-decoration: none; font-weight: 600; font-size: .95rem; }
 
+.top nav a.lang {
+  border: 1px solid #ccc; border-radius: 6px; padding: .1rem .5rem; font-size: .85rem;
+}
+
 .btn {
   display: inline-block; padding: .8rem 1.4rem; border-radius: 999px;
   background: var(--ink); color: #fff; text-decoration: none; font-weight: 700;
@@ -75,5 +79,5 @@ footer a { margin: 0 .2rem; }
 @media (max-width: 800px) {
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .cards, .two { grid-template-columns: 1fr; }
-  .top nav a:not(.btn) { display: none; }
+  .top nav a:not(.btn):not(.lang) { display: none; }
 }
