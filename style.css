@@ -34,6 +34,8 @@ body {
 }
 
 img { max-width: 100%; height: auto; display: block; }
+picture { display: contents; }
+picture > source { display: none; }
 a { color: inherit; }
 
 .top {
