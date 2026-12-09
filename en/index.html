@@ -126,14 +126,20 @@
 </head>
 <body>
   <header class="top">
-    <a href="./" class="brand"><img src="../images/logo.png" alt="Kettlebell Amsterdam" width="120"></a>
-    <nav>
+    <a href="./" class="brand" aria-label="Kettlebell Amsterdam">
+      <img src="../images/logo-mark.png" alt="" width="33" height="40">
+      <span class="brand-name">Kettlebell <span class="brand-sub">Amsterdam</span></span>
+    </a>
+    <nav id="site-nav" aria-label="Main navigation">
       <a href="#training">Training</a>
       <a href="#location">Location</a>
       <a href="#team">Team</a>
       <a href="../" class="lang" lang="nl" hreflang="nl">NL</a>
-      <a href="https://www.eversports.nl/s/kettlebell-amsterdam" class="btn btn-small">Book a class</a>
     </nav>
+    <a href="https://www.eversports.nl/s/kettlebell-amsterdam" class="btn btn-small">Book a class</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
   </header>
 
   <main>
@@ -235,5 +241,6 @@
     </p>
     <p class="small">Kettlebell Amsterdam is part of Volcmar Hellendoorn Personal Training (KvK 61963240).</p>
   </footer>
+  <script src="../menu.js" defer></script>
 </body>
 </html>

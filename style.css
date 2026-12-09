@@ -32,18 +32,26 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 
 .top {
-  position: sticky; top: 0; z-index: 10;
+  position: sticky; top: 0; z-index: 20;
   display: flex; align-items: center; justify-content: space-between;
-  gap: 1rem; padding: .6rem 1.25rem;
-  background: rgba(255,255,255,.95);
+  gap: 1rem; padding: .55rem 1.25rem;
+  background: #fff;
   border-bottom: 1px solid #eee;
 }
-.top nav { display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; }
+.brand img { height: 40px; width: auto; }
+.brand-name {
+  display: flex; flex-direction: column;
+  font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; line-height: 1; letter-spacing: .01em; text-transform: uppercase;
+}
+.brand-sub { font-family: var(--font-body); font-weight: 600; font-size: .62rem; letter-spacing: .32em; color: var(--muted); margin-top: .25rem; }
+.top nav { display: flex; align-items: center; gap: 1.1rem; }
 .top nav a { text-decoration: none; font-weight: 600; font-size: .95rem; }
 
 .top nav a.lang {
-  border: 1px solid #ccc; border-radius: 6px; padding: .1rem .5rem; font-size: .85rem;
+  border: 1px solid #bbb; border-radius: 6px; padding: .3rem .6rem; font-size: .85rem; line-height: 1;
 }
+.menu-toggle { display: none; }
 
 .btn {
   display: inline-block; padding: .8rem 1.4rem; border-radius: 999px;
@@ -97,5 +105,23 @@ footer a { margin: 0 .2rem; }
 @media (max-width: 800px) {
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .cards, .two { grid-template-columns: 1fr; }
-  .top nav a:not(.btn):not(.lang) { display: none; }
+  .top { padding: .55rem 1rem; gap: .75rem; }
+  .js .menu-toggle {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 44px; min-height: 44px; border: 1px solid var(--ink); border-radius: 999px;
+    background: transparent; color: var(--ink); cursor: pointer;
+  }
+  .js .top nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 0;
+    padding: .5rem 1rem 1rem; background: #fff; border-bottom: 1px solid #ddd;
+    box-shadow: 0 16px 24px rgba(0,0,0,.08);
+  }
+  .js.menu-open .top nav { display: flex; }
+  .top nav a { padding: .75rem 0; font-size: 1.05rem; }
+  .top nav a.lang { align-self: flex-start; margin-top: .5rem; padding: .5rem .85rem; }
+}
+
+@media (max-width: 349px) {
+  .brand-name { display: none; }
 }
