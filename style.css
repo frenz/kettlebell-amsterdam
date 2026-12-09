@@ -45,7 +45,7 @@ a { color: inherit; }
   background: #fff;
   border-bottom: 1px solid #eee;
 }
-.brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; }
+.brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; flex-shrink: 0; }
 .brand img { height: 40px; width: auto; }
 /* Lettering as in the logo: bold sans, KETTLEBELL near-black, AMSTERDAM light grey and right-aligned */
 .brand-name {
@@ -60,6 +60,7 @@ a { color: inherit; }
   border: 1px solid #bbb; border-radius: 6px; padding: .3rem .6rem; font-size: .85rem; line-height: 1;
 }
 .menu-toggle { display: none; }
+.lang-top { display: none; }
 
 .btn {
   display: inline-block; padding: .8rem 1.4rem; border-radius: 999px;
@@ -248,6 +249,13 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
   .js.menu-open .top nav { display: flex; }
   .top nav a { padding: .75rem 0; font-size: 1.05rem; }
   .top nav a.lang { align-self: flex-start; margin-top: .5rem; padding: .5rem .85rem; }
+  .js .top nav a.lang { display: none; }
+  .js .lang-top {
+    display: inline-flex; align-items: center; justify-content: center; margin-left: auto;
+    min-width: 44px; min-height: 44px; padding: 0 .5rem; border: 1px solid #bbb; border-radius: 999px;
+    text-decoration: none; font-weight: 700; font-size: .85rem; color: var(--ink);
+  }
+  .js .lang-top + .btn-small { margin-left: 0; }
   html:not(.js) .top { flex-wrap: wrap; }
   html:not(.js) .top nav { order: 3; flex-basis: 100%; flex-wrap: wrap; gap: 0 1.1rem; padding-top: .25rem; border-top: 1px solid #eee; }
 
@@ -289,6 +297,11 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
 
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem 1.5rem; }
   .footer-brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 499px) {
+  .js .btn-more { display: none; }
+  .js .lang-top { min-width: 40px; }
 }
 
 @media (max-width: 389px) {
