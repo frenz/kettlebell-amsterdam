@@ -102,6 +102,15 @@ a { color: inherit; }
 .checks li::before { content: ""; position: absolute; left: 0; top: .5em; width: .6rem; height: .6rem; border-radius: 50%; background: var(--accent); }
 .card { border: 1px solid #e6e6e6; border-radius: var(--radius); padding: 1.3rem; }
 .card.highlight { border: 2px solid var(--accent); }
+.pricing {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 2rem; align-items: center;
+  border: 2px solid var(--accent); border-radius: var(--radius); padding: 1.4rem 1.6rem; margin-top: 1rem;
+}
+.price { font-family: var(--font-display); font-weight: 800; font-size: 2.6rem; line-height: 1; margin: 0; }
+.price small { display: block; font-family: var(--font-body); font-weight: 600; font-size: .9rem; color: var(--muted); margin-top: .3rem; }
+.pricing h3 { margin: 0 0 .25rem; }
+.pricing div p { margin: 0; }
+.pricing .link { white-space: nowrap; }
 .card h3, .person h3, .two h3 { margin: 0 0 .3rem; }
 .when { font-weight: 700; margin: 0 0 .5rem; }
 .link { font-weight: 700; color: var(--accent); }
@@ -128,6 +137,7 @@ footer a { margin: 0 .2rem; }
   .event { margin-top: 2rem; }
   .event-inner { grid-template-columns: 1fr; gap: 1rem; justify-items: start; }
   .event-date { flex-direction: row; align-items: baseline; gap: .45rem; padding: 0; border: 0; }
+  .pricing { grid-template-columns: 1fr; gap: 1rem; }
   .top { padding: .55rem 1rem; gap: .75rem; }
   .js .menu-toggle {
     display: inline-flex; align-items: center; justify-content: center;
