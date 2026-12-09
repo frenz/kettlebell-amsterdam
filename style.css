@@ -159,13 +159,13 @@ a { color: inherit; }
 .person p { margin: 0 0 .75rem; }
 .person p:last-child { margin-bottom: 0; }
 .portrait { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius); filter: grayscale(1); }
-.podium { display: grid; grid-template-columns: 170px 1fr; gap: 1.5rem; align-items: center; max-width: 760px; margin: 2.75rem 0 0; }
+.podium { display: grid; grid-template-columns: 170px 1fr; gap: 1.5rem; align-items: center; max-width: 760px; margin: 2.75rem auto 0; }
 .podium img { width: 100%; height: auto; border-radius: var(--radius); filter: grayscale(1); }
 .podium figcaption { color: var(--muted); font-size: .95rem; }
 .podium .eyebrow { display: block; margin-bottom: .4rem; }
 .note { color: var(--muted); margin-top: 1.5rem; }
-.locations { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 1.25rem; margin-top: 1.5rem; align-items: stretch; }
-.location-photo { margin: 0; display: grid; grid-template: 1fr / 1fr; min-height: 240px; border-radius: var(--radius); overflow: hidden; }
+.locations { display: grid; grid-template-columns: 1fr 1.15fr; gap: 1.25rem; margin-top: 1.5rem; align-items: stretch; }
+.location-photo { margin: 0; grid-row: span 2; display: grid; grid-template: 1fr / 1fr; border-radius: var(--radius); overflow: hidden; }
 .location-photo img { grid-area: 1 / 1; width: 100%; height: 100%; object-fit: cover; }
 .location-photo figcaption { grid-area: 1 / 1; align-self: end; justify-self: start; margin: .9rem; padding: .35rem .7rem; border-radius: 8px; background: rgba(20,20,20,.78); color: #fff; font-size: .85rem; font-weight: 600; }
 .place { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.4rem; }
@@ -225,7 +225,7 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
   .class-card { grid-template-columns: 1fr; }
   .class-actions { justify-items: start; }
   .locations { grid-template-columns: 1fr; }
-  .location-photo { min-height: 0; aspect-ratio: 16 / 10; }
+  .location-photo { grid-row: auto; min-height: 0; aspect-ratio: 16 / 10; }
   .split { gap: 1.75rem; }
   .event { margin-top: 2rem; }
   .event-inner { grid-template-columns: 1fr; gap: 1rem; justify-items: start; }
