@@ -1,0 +1,4 @@
+# GitHub Pages build settings
+# social/ holds Instagram assets kept in the repo but not served on the website.
+exclude:
+  - social
