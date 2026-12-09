@@ -15,6 +15,7 @@
   --accent: #b84a2e;
   --accent-soft: #fbeee9;
   --accent-line: #ebc4b5;
+  --line: #e4e2dd;
   --radius: 14px;
   --font-display: "Archivo", "Arial Black", system-ui, sans-serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Verdana, sans-serif;
@@ -102,6 +103,20 @@ a { color: inherit; }
 .checks li::before { content: ""; position: absolute; left: 0; top: .5em; width: .6rem; height: .6rem; border-radius: 50%; background: var(--accent); }
 .card { border: 1px solid #e6e6e6; border-radius: var(--radius); padding: 1.3rem; }
 .card.highlight { border: 2px solid var(--accent); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.rooster, .pricing { scroll-margin-top: 80px; }
+.rooster { margin-top: 2.25rem; }
+.rooster h3, .steps-title { margin: 0 0 .75rem; }
+.rooster table { width: 100%; border-collapse: collapse; }
+.rooster th, .rooster td { text-align: left; padding: .8rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.rooster thead th { font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.rooster tbody th { font-weight: 700; }
+.rooster .small { margin: .75rem 0 0; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; counter-reset: step; }
+.steps li { counter-increment: step; border-top: 3px solid var(--ink); padding-top: .9rem; }
+.steps li::before { content: counter(step); display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; line-height: 1; color: var(--accent); margin-bottom: .5rem; }
+.steps strong { display: block; margin-bottom: .15rem; }
+.steps-title { margin-top: 2.25rem; }
 .pricing {
   display: grid; grid-template-columns: auto 1fr auto; gap: 2rem; align-items: center;
   border: 2px solid var(--accent); border-radius: var(--radius); padding: 1.4rem 1.6rem; margin-top: 1rem;
@@ -138,6 +153,7 @@ footer a { margin: 0 .2rem; }
   .event-inner { grid-template-columns: 1fr; gap: 1rem; justify-items: start; }
   .event-date { flex-direction: row; align-items: baseline; gap: .45rem; padding: 0; border: 0; }
   .pricing { grid-template-columns: 1fr; gap: 1rem; }
+  .steps { grid-template-columns: 1fr; gap: 1rem; }
   .top { padding: .55rem 1rem; gap: .75rem; }
   .js .menu-toggle {
     display: inline-flex; align-items: center; justify-content: center;
