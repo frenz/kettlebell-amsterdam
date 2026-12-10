@@ -15,4 +15,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kettlebellamsterdam.nl/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kettlebellamsterdam.nl/" />
   </url>
+  <url>
+    <loc>https://kettlebellamsterdam.nl/kettlebell-sport/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://kettlebellamsterdam.nl/kettlebell-sport/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kettlebellamsterdam.nl/en/kettlebell-sport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kettlebellamsterdam.nl/kettlebell-sport/" />
+  </url>
+  <url>
+    <loc>https://kettlebellamsterdam.nl/en/kettlebell-sport/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://kettlebellamsterdam.nl/kettlebell-sport/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kettlebellamsterdam.nl/en/kettlebell-sport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kettlebellamsterdam.nl/kettlebell-sport/" />
+  </url>
 </urlset>
