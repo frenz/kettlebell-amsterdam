@@ -1,1 +1,4 @@
 .DS_Store
+
+# private/ holds personal data such as Instagram follower lists. Never commit or publish it.
+private/
