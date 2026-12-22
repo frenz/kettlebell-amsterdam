@@ -20,6 +20,9 @@
   --dark-muted: #b9b6b0;
   --dark-card: #1d1d1d;
   --dark-line: #333;
+  /* Two roles the brand guide does not list: soft light text on dark, and borders of buttons on white */
+  --dark-soft: #e4e2dd;
+  --control-line: #b9b6b0;
   --radius: 14px;
   --font-display: "Archivo", "Arial Black", system-ui, sans-serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Verdana, sans-serif;
@@ -47,14 +50,14 @@ a { color: inherit; }
   background: #fff;
   border-bottom: 1px solid var(--line);
 }
-.brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; flex-shrink: 0; }
-.brand img { height: 40px; width: auto; }
-/* Lettering is part of the logo drawing, see brand/ */
-.brand .brand-name { height: 19px; }
+.brand { display: flex; align-items: center; text-decoration: none; flex-shrink: 0; }
+/* The horizontal logo from brand/, lettering included. Under 350 px wide the HTML swaps in the mark without text. */
+.brand picture { display: block; }
+.brand img { display: block; height: 44px; width: auto; aspect-ratio: 197 / 44; }
 .top nav { display: flex; align-items: center; gap: 1.1rem; }
 .top nav a { text-decoration: none; font-weight: 600; font-size: .95rem; }
 .top nav a.lang {
-  border: 1px solid var(--dark-muted); border-radius: 6px; padding: .3rem .6rem; font-size: .85rem; line-height: 1;
+  border: 1px solid var(--control-line); border-radius: 6px; padding: .3rem .6rem; font-size: .85rem; line-height: 1;
 }
 .menu-toggle { display: none; }
 .lang-top { display: none; }
@@ -83,7 +86,7 @@ a { color: inherit; }
 }
 .hero .eyebrow { color: var(--accent-bright); }
 .hero h1 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.02em; font-size: clamp(2.1rem, 4.4vw, 3.5rem); line-height: 1.02; margin: 0 0 1.1rem; text-wrap: balance; }
-.hero .lead { color: var(--line); font-size: 1.15rem; max-width: 34rem; }
+.hero .lead { color: var(--dark-soft); font-size: 1.15rem; max-width: 34rem; }
 .hero .actions { justify-content: flex-start; }
 .hero .btn { background: var(--accent-bright); border-color: var(--accent-bright); color: var(--ink); }
 .hero .btn:hover { background: #fff; border-color: #fff; color: var(--ink); }
@@ -249,8 +252,7 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
 
 @media (max-width: 800px) {
   .top { padding: .55rem 1rem; gap: .75rem; }
-  .brand img { height: 34px; }
-  .brand .brand-name { height: 16px; }
+  .brand img { height: 38px; }
   .top .btn-small { white-space: nowrap; padding: .45rem .8rem; font-size: .9rem; margin-left: auto; }
   .js .menu-toggle {
     display: inline-flex; align-items: center; justify-content: center;
@@ -269,7 +271,7 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
   .js .top nav a.lang { display: none; }
   .js .lang-top {
     display: inline-flex; align-items: center; justify-content: center; margin-left: auto;
-    min-width: 44px; min-height: 44px; padding: 0 .5rem; border: 1px solid var(--dark-muted); border-radius: 999px;
+    min-width: 44px; min-height: 44px; padding: 0 .5rem; border: 1px solid var(--control-line); border-radius: 999px;
     text-decoration: none; font-weight: 700; font-size: .85rem; color: var(--ink);
   }
   .js .lang-top + .btn-small { margin-left: 0; }
@@ -323,13 +325,11 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
 
 @media (max-width: 389px) {
   .top { gap: .5rem; padding: .55rem .75rem; }
-  .brand { gap: .4rem; }
-  .brand img { height: 30px; }
-  .brand .brand-name { height: 15px; }
+  .brand img { height: 33px; }
 }
 
 @media (max-width: 349px) {
-  .brand .brand-name { display: none; }
+  .brand img { height: 30px; aspect-ratio: 63 / 30; }
   .footer-grid { grid-template-columns: 1fr; }
 }
 
