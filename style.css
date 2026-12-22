@@ -231,6 +231,8 @@ a { color: inherit; }
 .crumbs a { color: var(--muted); }
 .lifts { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
 .lifts li { border-left: 3px solid var(--accent); padding: .2rem 0 .2rem 1rem; line-height: 1.6; }
+.travel { margin-top: 1.5rem; }
+.article h2[id] { scroll-margin-top: 80px; }
 .lifts strong { display: block; font-family: var(--font-display); font-weight: 800; }
 #site-nav a[aria-current="page"] { color: var(--accent); }
 
@@ -331,6 +333,8 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
 @media (max-width: 349px) {
   .brand img { height: 30px; aspect-ratio: 63 / 30; }
   .footer-grid { grid-template-columns: 1fr; }
+  .article .rooster th, .article .rooster td { padding-left: .25rem; padding-right: .25rem; }
+  .article .rooster .badge { margin-left: 0; white-space: normal; }
 }
 
 /* Click-to-zoom photos (zoom.js) */
