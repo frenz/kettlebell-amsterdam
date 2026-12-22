@@ -47,10 +47,10 @@ a { color: inherit; }
   background: #fff;
   border-bottom: 1px solid var(--line);
 }
-.brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; flex-shrink: 0; }
-.brand img { height: 40px; width: auto; }
-/* Lettering is part of the logo drawing, see brand/ */
-.brand .brand-name { height: 19px; }
+.brand { display: flex; align-items: center; text-decoration: none; flex-shrink: 0; }
+/* The horizontal logo from brand/, lettering included. Under 350 px wide the HTML swaps in the mark without text. */
+.brand picture { display: block; }
+.brand img { display: block; height: 44px; width: auto; aspect-ratio: 197 / 44; }
 .top nav { display: flex; align-items: center; gap: 1.1rem; }
 .top nav a { text-decoration: none; font-weight: 600; font-size: .95rem; }
 .top nav a.lang {
@@ -249,8 +249,7 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
 
 @media (max-width: 800px) {
   .top { padding: .55rem 1rem; gap: .75rem; }
-  .brand img { height: 34px; }
-  .brand .brand-name { height: 16px; }
+  .brand img { height: 38px; }
   .top .btn-small { white-space: nowrap; padding: .45rem .8rem; font-size: .9rem; margin-left: auto; }
   .js .menu-toggle {
     display: inline-flex; align-items: center; justify-content: center;
@@ -323,13 +322,11 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
 
 @media (max-width: 389px) {
   .top { gap: .5rem; padding: .55rem .75rem; }
-  .brand { gap: .4rem; }
-  .brand img { height: 30px; }
-  .brand .brand-name { height: 15px; }
+  .brand img { height: 33px; }
 }
 
 @media (max-width: 349px) {
-  .brand .brand-name { display: none; }
+  .brand img { height: 30px; aspect-ratio: 63 / 30; }
   .footer-grid { grid-template-columns: 1fr; }
 }
 

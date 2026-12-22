@@ -36,4 +36,4 @@ Headings use Archivo ExtraBold, in [`../fonts`](../fonts) with its licence. Arch
 
 ## Website
 
-The colours are variables at the top of `style.css`. `images/logo-mark.svg`, `images/logo-wordmark.svg` and `images/icon.svg` come from these logos.
+The colours are variables at the top of `style.css`. `images/logo-horizontal.svg` (header), `images/logo-mark.svg` (header under 350 px wide) and `images/icon.svg` (browser icon) come from these logos.
