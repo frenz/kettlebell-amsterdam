@@ -1,4 +1,6 @@
 # GitHub Pages build settings
+# brand/ holds the logos and the brand guide, also kept in the repo but not served.
 # social/ holds Instagram assets kept in the repo but not served on the website.
 exclude:
   - social
+  - brand
