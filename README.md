@@ -9,6 +9,8 @@ Static one-page site for Kettlebell Amsterdam: schedule, prices, locations, team
 - `menu.js`: mobile navigation toggle
 - `fonts/`: self-hosted Archivo heading font (SIL Open Font License, see `fonts/OFL.txt`)
 - `images/`: logo, icons and photos (WebP with JPEG fallback)
+- `brand/`: logos and the brand guide (kept in the repo, not served on the website)
+- `social/`: Instagram assets (kept in the repo, not served on the website)
 - `robots.txt`, `sitemap.xml`: for search engines
 
 No build step: open `index.html` in a browser. To host it, GitHub Pages can serve the repo root, and the domain kettlebellamsterdam.nl can point to it.
