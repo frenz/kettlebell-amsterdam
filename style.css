@@ -232,6 +232,7 @@ a { color: inherit; }
 .lifts { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
 .lifts li { border-left: 3px solid var(--accent); padding: .2rem 0 .2rem 1rem; line-height: 1.6; }
 .travel { margin-top: 1.5rem; }
+.article .rooster + picture { display: block; margin-top: 1.5rem; }
 .article h2[id] { scroll-margin-top: 80px; }
 .lifts strong { display: block; font-family: var(--font-display); font-weight: 800; }
 #site-nav a[aria-current="page"] { color: var(--accent); }
