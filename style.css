@@ -208,7 +208,7 @@ a { color: inherit; }
 .contact { background: var(--ink); color: #fff; padding: 4rem 1.25rem; scroll-margin-top: 70px; }
 .contact-inner { max-width: 1080px; margin: 0 auto; }
 .contact h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.015em; font-size: clamp(1.6rem, 3.2vw, 2.3rem); line-height: 1.15; margin: 0; text-wrap: balance; }
-.contact-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.75rem; }
+.contact-options { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.75rem; }
 .contact-option { display: block; height: 100%; text-decoration: none; color: #fff; background: var(--dark-card); border: 1px solid var(--dark-line); border-radius: var(--radius); padding: 1.35rem 1.4rem; transition: border-color .15s ease; }
 .contact-option:hover, .contact-option:focus-visible { border-color: var(--accent-bright); }
 .contact-option h3 { margin: 0 0 .5rem; font-size: 1.15rem; }
