@@ -4,6 +4,7 @@ Static one-page site for Kettlebell Amsterdam: schedule, prices, locations, team
 
 - `index.html`: the page (Dutch)
 - `en/index.html`: the page (English)
+- `kettlebell-cooldown/`, `en/kettlebell-cooldown/`: 10 minute cool-down routine with drawings
 - `404.html`: not-found page served by GitHub Pages
 - `style.css`: styles
 - `menu.js`: mobile navigation toggle
